@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        /* Black, Gold, White Theme - Light Mode */
+        --background: 0.98 0 0;
+        --foreground: 0.15 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0 0;
+        /* Gold primary color */
+        --primary: 0.65 0.15 65;
+        --primary-foreground: 0.15 0 0;
+        /* Light gold secondary */
+        --secondary: 0.92 0.08 65;
+        --secondary-foreground: 0.15 0 0;
+        /* Muted grays */
+        --muted: 0.94 0.01 0;
+        --muted-foreground: 0.45 0.01 0;
+        /* Gold accent */
+        --accent: 0.75 0.12 65;
+        --accent-foreground: 0.15 0 0;
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.99 0 0;
+        --border: 0.88 0.01 0;
+        --input: 0.88 0.01 0;
+        --ring: 0.65 0.15 65;
+        /* Chart colors with gold tones */
+        --chart-1: 0.65 0.15 65;
+        --chart-2: 0.70 0.12 50;
+        --chart-3: 0.60 0.18 80;
+        --chart-4: 0.55 0.20 45;
+        --chart-5: 0.75 0.10 70;
+        --sidebar: 0.98 0 0;
+        --sidebar-foreground: 0.15 0 0;
+        --sidebar-primary: 0.65 0.15 65;
+        --sidebar-primary-foreground: 0.15 0 0;
+        --sidebar-accent: 0.94 0.01 0;
+        --sidebar-accent-foreground: 0.15 0 0;
+        --sidebar-border: 0.88 0.01 0;
+        --sidebar-ring: 0.65 0.15 65;
+    }
+
+    .dark {
+        /* Black, Gold, White Theme - Dark Mode */
+        --background: 0.12 0.01 0;
+        --foreground: 0.95 0.01 0;
+        --card: 0.18 0.02 0;
+        --card-foreground: 0.95 0.01 0;
+        --popover: 0.18 0.02 0;
+        --popover-foreground: 0.95 0.01 0;
+        /* Bright gold for dark mode */
+        --primary: 0.75 0.18 65;
+        --primary-foreground: 0.12 0.01 0;
+        /* Darker gold secondary */
+        --secondary: 0.25 0.05 65;
+        --secondary-foreground: 0.95 0.01 0;
+        /* Dark grays */
+        --muted: 0.22 0.02 0;
+        --muted-foreground: 0.60 0.02 0;
+        /* Gold accent for dark mode */
+        --accent: 0.70 0.15 65;
+        --accent-foreground: 0.95 0.01 0;
+        --destructive: 0.50 0.25 25;
+        --destructive-foreground: 0.95 0.01 0;
+        --border: 0.28 0.02 0;
+        --input: 0.28 0.02 0;
+        --ring: 0.75 0.18 65;
+        /* Chart colors with gold tones for dark mode */
+        --chart-1: 0.75 0.18 65;
+        --chart-2: 0.70 0.15 50;
+        --chart-3: 0.65 0.20 80;
+        --chart-4: 0.60 0.22 45;
+        --chart-5: 0.80 0.12 70;
+        --sidebar: 0.18 0.02 0;
+        --sidebar-foreground: 0.95 0.01 0;
+        --sidebar-primary: 0.75 0.18 65;
+        --sidebar-primary-foreground: 0.12 0.01 0;
+        --sidebar-accent: 0.25 0.05 65;
+        --sidebar-accent-foreground: 0.95 0.01 0;
+        --sidebar-border: 0.28 0.02 0;
+        --sidebar-ring: 0.75 0.18 65;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}

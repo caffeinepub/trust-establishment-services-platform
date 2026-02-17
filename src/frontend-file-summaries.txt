@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, authentication flow, profile setup handling, and theme provider integration.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including user profiles, consultations, educational content, client progress, testimonials, and Stripe payment integration.",
+  "frontend/src/components/Layout.tsx": "Application layout component with responsive header navigation featuring company logo at the start, authentication controls, Admin Portal button (visible only to admins), mobile menu, and footer with logo and branding.",
+  "frontend/src/components/ProfileSetup.tsx": "User profile setup modal that collects name, email, phone, and address information for first-time authenticated users.",
+  "frontend/src/pages/LandingPage.tsx": "Professional landing page with hero section, features showcase, benefits list, testimonials display, social media sharing, and call-to-action sections.",
+  "frontend/src/pages/Dashboard.tsx": "User dashboard displaying consultation history, client progress tracking, and statistics with tabbed interface, fixed to use correct enum values without __kind__ wrapper.",
+  "frontend/src/pages/ConsultationBooking.tsx": "Consultation booking page with free/paid options, date/time selection using calendar component, and Stripe payment integration, fixed to use plain enum values for type and status.",
+  "frontend/src/pages/EducationLibrary.tsx": "Educational content library with tabbed interface for videos and ebooks, including download functionality for ebooks, fixed to use correct enum property names.",
+  "frontend/src/pages/AdminDashboard.tsx": "Comprehensive admin dashboard for managing consultations, uploading educational content with progress tracking, and configuring Stripe payment settings, fixed to use correct property names and enum values.",
+  "frontend/src/pages/PaymentSuccess.tsx": "Payment success confirmation page displayed after successful Stripe checkout completion.",
+  "frontend/src/pages/PaymentFailure.tsx": "Payment failure/cancellation page displayed when Stripe checkout is cancelled or fails.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring luxury black, gold, and white theme for trust services, supporting both light and dark modes with gold accents throughout."
+}
